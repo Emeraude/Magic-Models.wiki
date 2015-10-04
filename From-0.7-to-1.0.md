@@ -1,0 +1,29 @@
+# Breaking Changes
+
+- Connection event has changed: `loaded` is now `ready`
+- Models are now directly available in `db` and `db.models` have been removed
+- Model names are now in **CamelCase**
+
+## Dropped features
+
+Some features that where deprecated in **0.7** are now removed:
+- all *async* functions
+- *required* validation rules
+
+# Others new features
+
+- An **use** method has been added to change the database after the connection
+- An **escape** method has been added, that escape the data (of the type you want) to make it injection proof
+- Default values have been added at the connection
+- A `close` event has been added
+
+## Non-breaking removals
+
+Some useless things that were not pertinent have been removed:
+- type of fields in model definition
+- size of fields in model definition
+- keys in model definition
+
+# Corrected bugs
+
+- All the datas where managed as strings. Now it also considers the type of the data sent
