@@ -6,14 +6,14 @@
 
 ## Dropped features
 
-Some features that where deprecated in **0.7** are now removed:
+Some features that were deprecated in **0.7** are now removed:
 - all *async* functions
 - *required* validation rules
 
 # Others new features
 
 - An **use** method has been added to change the database after the connection
-- An **escape** method has been added, that escape the data (of the type you want) to make it injection proof
+- An **escape** method has been added, that escapes the data (of the type you want) to make it injection proof
 - Default values have been added at the connection
 - A `close` event has been added
 
@@ -26,4 +26,5 @@ Some useless things that were not pertinent have been removed:
 
 # Corrected bugs
 
-- All the datas where managed as strings. Now it also considers the type of the data sent
+- All the data were managed as strings. Now it also considers the type of the data sent
+- Aliases fields are managed in all the queries
