@@ -11,12 +11,17 @@ Some features that were deprecated in **0.7** are now removed:
 - all *async* functions
 - *required* validation rules
 
+Other features have also been removed:
+- `model.count` has been removed because it have been replaced by aggregate functions (see below).
+- old `model.find` method does not exists anymore
+
 # Others new features
 
 - An **use** method has been added to change the database after the connection
 - An **escape** method has been added, that escapes the data (of the type you want) to make it injection proof
 - Default values have been added at the connection
 - A `close` event has been added
+- Aggregation functions are now managed in the SELECT clause. For exemple, `COUNT(*)` will be `fields: [{count: '*'}]`
 
 ## Non-breaking removals
 
@@ -29,3 +34,4 @@ Some useless things that were not pertinent have been removed:
 
 - All the data were managed as strings. Now it also considers the type of the data sent
 - Aliases fields are managed in all the queries
+- Fields that are not defined in the model are still added to the query
