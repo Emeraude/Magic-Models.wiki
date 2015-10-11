@@ -4,6 +4,7 @@
 - Models are now directly available in `db` and `db.models` have been removed
 - Model names are now in **CamelCase**
 - `model.all` has been renamed into `model.find`, so the old `model.find` that get only one row does not exists anymore
+- `db.modelsDir` has been renames into `db.load` and easier to use since the given paths are relative to the file that call the function.
 
 ## Dropped features
 
