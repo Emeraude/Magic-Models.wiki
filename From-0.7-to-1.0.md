@@ -22,6 +22,7 @@ Other features have also been removed:
 - Default values have been added at the connection
 - A `close` event has been added
 - Aggregation functions are now managed in the SELECT clause. For exemple, `COUNT(*)` will be `fields: [{count: '*'}]`
+- In the **infos** object you get after a query, there is now two new values: `queryTime`, which is the time used by the query, and `totalTime`, which is the time used by the orm to create the query and execute it.
 
 ## Non-breaking removals
 
