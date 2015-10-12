@@ -15,6 +15,7 @@ Some features that were deprecated in **0.7** are now removed:
 Other features have also been removed:
 - `model.count` has been removed because it have been replaced by aggregate functions (see below).
 - old `model.find` method does not exists anymore
+- hooks *beforeSave* and *afterSave* have been removed because it's not pertinent to have a function that takes differents parameters you cannot distinguish
 
 # Others new features
 
