@@ -38,3 +38,4 @@ Some useless things that were not pertinent have been removed:
 - All the data were managed as strings. Now it also considers the type of the data sent
 - Aliases fields are managed in all the queries
 - Fields that are not defined in the model are still added to the query
+- `between`, `min` and `max` validation rules now manage floating numbers
